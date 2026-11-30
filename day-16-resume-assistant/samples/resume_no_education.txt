@@ -1,0 +1,10 @@
+Sara Ahmed | sara.ahmed@example.com
+SKILLS
+JavaScript, React, Node.js, Git, REST APIs
+PROJECTS
+Task Manager App - Created a React app where users can add and complete tasks.
+Chat Room - Built a simple real-time chat using Node.js and sockets.
+EXPERIENCE
+Freelance Web Developer (2024-2025)
+- Made websites for small local businesses.
+- Fixed layout problems and improved page speed on 3 client sites.

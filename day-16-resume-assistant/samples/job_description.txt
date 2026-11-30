@@ -1,0 +1,3 @@
+Junior Python Developer
+Requirements: Python, SQL, Git, REST APIs, basic Docker knowledge.
+Nice to have: Flask, unit testing. You will build and maintain internal tools and fix bugs.

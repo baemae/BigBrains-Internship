@@ -1,0 +1,13 @@
+Ayesha Khan | ayesha.khan@example.com | Lahore
+EDUCATION
+BS Computer Science, Example University, 2022-2026
+SKILLS
+Python, SQL, HTML, CSS, Git
+PROJECTS
+Library Tracker - Built a web app for tracking book loans. Worked on the database.
+Weather Dashboard - Made a dashboard that shows weather data from an API.
+EXPERIENCE
+Intern, Sample Tech (Summer 2025)
+- Helped the team with testing.
+- Made reports for the manager.
+- Fixed bugs in the login page, reducing support tickets by 15%.
