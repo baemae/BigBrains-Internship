@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 qdrant_db/
 .vscode/
+day-18-advanced-rag/index_cache.pkl
+day-20-agent-memory/memory.db
