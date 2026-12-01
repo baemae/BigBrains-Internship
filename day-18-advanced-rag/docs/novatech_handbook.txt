@@ -1,0 +1,23 @@
+NovaTech Support Handbook. This handbook explains how the NovaTech support team handles customer requests for the NT-X200 router and the NovaCloud app.
+
+Error E-4021 means the NT-X200 router failed to obtain an IP address from the internet provider. To fix it, restart the router, wait two minutes and check that the WAN cable is firmly connected.
+
+Error E-5107 means the firmware update was interrupted. Do not unplug the router; hold the reset button for ten seconds and run the update again from the NovaCloud app.
+
+The NT-X200 router has a two-year warranty from the purchase date. The warranty covers hardware defects but does not cover damage caused by water, power surges or unauthorised repairs.
+
+Customers can return an unused NT-X200 within 14 days of delivery for a full refund. Refunds are processed within 7 working days after the returned item is inspected.
+
+Support hours are Monday to Saturday, 9 AM to 9 PM Pakistan time. Support is closed on Sundays and national holidays. Urgent outages are handled by the on-call engineer.
+
+Priority levels: P1 is a complete outage affecting many customers and gets a response within 30 minutes. P2 is a partial slowdown with a response within 4 hours. P3 is a general question with a response within 2 working days.
+
+To reset the NT-X200 to factory settings, press and hold the reset button for 15 seconds until the front light blinks white. All saved Wi-Fi names and passwords will be erased.
+
+The NovaCloud app lets customers manage up to 25 connected devices, set parental controls and view weekly usage reports. Guest Wi-Fi can be enabled from the Network tab.
+
+The NT-X200 supports Wi-Fi 6 with speeds up to 3000 Mbps and has four gigabit LAN ports and one WAN port. It is recommended for homes up to 150 square metres.
+
+Customers who are slow to get a reply may escalate by emailing the support lead. Escalated tickets are reviewed within one working day.
+
+Our office is located in Johar Town, Lahore. Walk-in repairs are available on weekdays only and require the original receipt.
